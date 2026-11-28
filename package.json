@@ -59,6 +59,7 @@
     "rt-client": "https://github.com/Azure-Samples/aoai-realtime-audio-sdk/releases/download/js/v0.5.0/rt-client-0.5.0.tgz",
     "sass": "^1.59.2",
     "spark-md5": "^3.0.2",
+    "temporal-polyfill": "^1.0.8",
     "use-debounce": "^9.0.4",
     "zod": "^3.24.1",
     "zustand": "^4.3.8"
@@ -97,6 +98,12 @@
     "watch": "^1.0.2",
     "webpack": "^5.88.1"
   },
+  "overrides": {
+    "@effect/platform-bun": "4.1.4",
+    "@effect/platform-node": "4.1.4",
+    "@effect/platform-node-shared": "4.1.4",
+    "effect": "4.1.4"
+  },
   "resolutions": {
     "@effect/platform-bun": "4.1.4",
     "@effect/platform-node": "4.1.4",
@@ -104,5 +111,5 @@
     "effect": "4.1.4",
     "lint-staged/yaml": "^2.2.2"
   },
-  "packageManager": "yarn@1.22.19"
+  "packageManager": "yarn@1.22.22"
 }

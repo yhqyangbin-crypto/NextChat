@@ -8,6 +8,11 @@ console.log("[Next] build with chunk: ", !disableChunk);
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // The lint config crashes next build (eslint-rule-composer + eslint 8.49);
+  // linting does not affect the build output, so run it separately.
+  eslint: {
+    ignoreDuringBuilds: true,
+  },
   webpack(config) {
     config.module.rules.push({
       test: /\.svg$/,
